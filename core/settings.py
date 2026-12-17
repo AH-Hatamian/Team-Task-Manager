@@ -50,6 +50,7 @@ if not DEBUG:
 INSTALLED_APPS = [
     'drf_spectacular_sidecar',
     'drf_spectacular',
+    'rest_framework_simplejwt.token_blacklist',
     'tasks',
     'rest_framework',
     'django_filters',
